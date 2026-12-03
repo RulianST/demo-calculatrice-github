@@ -1,5 +1,6 @@
 #include <iostream>
 #include "menu.h"
+#include "addition.h"
 // [includes]
 int main()
 {
@@ -18,6 +19,10 @@ break;
 switch (choix)
 {
 // [operations]
+case 1:
+ std::cout << "Résultat : " << addition(a, b) << '\n';
+ break;
+
 default:
 std::cout << "Opération pas encore disponible\n";
 }
