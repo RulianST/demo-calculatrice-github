@@ -1,6 +1,9 @@
 #include <iostream>
 #include "menu.h"
 #include "addition.h"
+#include "soustraction.h"
+#include "multiplication.h"
+
 // [includes]
 int main()
 {
@@ -20,8 +23,15 @@ switch (choix)
 {
 // [operations]
 case 1:
- std::cout << "Résultat : " << addition(a, b) << '\n';
+ std::cout << "Resultat : " << addition(a, b) << '\n';
  break;
+case 2:
+ std::cout << "Resultat : " << soustraction(a, b) << '\n';
+ break;
+case 3:
+std::cout << "Resultat : " << multiplication(a, b) << '\n';
+break;
+
 
 default:
 std::cout << "Opération pas encore disponible\n";
